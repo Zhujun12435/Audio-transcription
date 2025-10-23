@@ -1,0 +1,7 @@
+{
+  "name": "Audio Transcriber",
+  "description": "A web application that leverages the Gemini API to provide real-time transcription of audio captured from the user’s microphone, with additional support for uploading audio files for transcription.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
